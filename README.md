@@ -31,6 +31,6 @@ Current interests include safe autonomous agents, operational governance, indepe
 
 ## Connect
 
-[AgenticFlowPro](https://www.agenticflowpro.com/) · [HelixCloudOps](https://helixcloudops.com/)
+[HelixGuardian](https://helixguardian.com/) · [HelixCloudOps](https://helixcloudops.com/)
 
 [brian.alvarez@agenticflowpro.com](mailto:brian.alvarez@agenticflowpro.com)
