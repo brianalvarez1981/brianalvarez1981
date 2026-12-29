@@ -9,7 +9,7 @@ My focus is practical autonomy: agents that operate within scoped permissions, r
 - **[HelixCloudOps](https://helixcloudops.com/)** — An AWS-native cloud operations platform for incident response, security and compliance workflows, cost optimization, and observability. It is [listed on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-hmoafn3bsrvm6). Marketplace availability does not imply that every research capability is released.
 - **HelixSpine** — Governance and orchestration beneath HelixCloudOps. My engineering work includes approval and change-record workflows, scoped cross-account access, tenant-aware controls, and rollback support for supported actions. These controls have implementation and test coverage; release and acceptance remain specific to each workflow.
 - **Engineering quality** — Built GitLab CI controls for dead code and hardcoded values, alongside automated backend/frontend testing, dependency checks, and release safeguards.
-- **[HelixSlopGuard](https://gitlab.com/agenticflowpro-public-work/helixslopguard)** — An early public TypeScript/Node.js CLI for reviewing application, infrastructure, script, and database code. It produces findings and proposed patches for human review.
+- **HelixSlopGuard** — An early public TypeScript/Node.js CLI for reviewing application, infrastructure, script, and database code. It produces findings and proposed patches for human review.
 
 Most product engineering lives in private GitLab repositories. This GitHub profile is a summary of that work.
 
@@ -31,6 +31,6 @@ Current interests include safe autonomous agents, operational governance, indepe
 
 ## Connect
 
-[AgenticFlowPro](https://www.agenticflowpro.com/) · [HelixCloudOps](https://helixcloudops.com/) · [Public GitLab work](https://gitlab.com/agenticflowpro-public-work/helixslopguard)
+[AgenticFlowPro](https://www.agenticflowpro.com/) · [HelixCloudOps](https://helixcloudops.com/)
 
 [brian.alvarez@agenticflowpro.com](mailto:brian.alvarez@agenticflowpro.com)
