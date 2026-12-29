@@ -23,6 +23,17 @@ Most product engineering lives in private GitLab repositories. This GitHub profi
 
 Current interests include safe autonomous agents, operational governance, independently measured outcomes, and validation of agent-to-agent handoffs. I keep implemented controls, bounded tests, experiments, and planned capabilities distinct.
 
+## Product and component READMEs
+
+| Product or component | Overview | Status |
+| --- | --- | --- |
+| HelixCloudOps | [README](products/helixcloudops/README.md) | Publicly listed AWS operations product; workflow-specific acceptance |
+| HelixSpine | [README](products/helixspine/README.md) | Implemented governance component |
+| HelixModel | [README](products/helixmodel/README.md) | Inference engineering and experimental model evaluation |
+| HelixPredict.dt | [README](products/helixpredict-dt/README.md) | Internal pilot packages and experimental forecasting |
+| HelixOS | [README](products/helixos/README.md) | Architecture research / reference design |
+| HelixSlopGuard | [README](products/helixslopguard/README.md) | Early public CLI MVP |
+
 ## Practical expertise
 
 - **Product and delivery:** platform roadmaps, API contracts, prototypes, acceptance criteria, and release decisions.
